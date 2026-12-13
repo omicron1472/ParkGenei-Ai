@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Vehicle Parking Slot Booking System 🅿️
 This project was developed as a full-stack MERN Smart Parking Management System.
 This repository is shared publicly for demonstration and interview purposes only.
@@ -827,3 +828,6 @@ Chitkara University
 © 2026 Vansh Kaushik. All rights reserved.
 This project is shared publicly for demonstration and interview purposes only.
 Unauthorized copying, redistribution, or reuse of this code is strictly prohibited.
+=======
+
+>>>>>>> fb288556e3c4d7f06890d38a41516ec91c56fd8c
