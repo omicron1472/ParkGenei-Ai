@@ -70,7 +70,7 @@ app.get('/', async (req, res) => {
 
   res.status(200).json({
     success: true,
-    message: 'Smart Vehicle Parking Backend API',
+    message: 'ParkGenie Ai Backend API',
     version: '2.0.0',
     database: {
       provider: 'supabase',
