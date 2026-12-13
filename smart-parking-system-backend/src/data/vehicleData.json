@@ -1,0 +1,459 @@
+{
+  "twoWheeler": {
+    "makes": [
+      {
+        "name": "Hero MotoCorp",
+        "models": [
+          { "name": "Splendor Plus", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "HF Deluxe", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Glamour", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Xtreme 160R", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Xpulse 200", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Pleasure Plus", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "Destini 125", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "Vida V1", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Vida V1 Pro", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Honda",
+        "models": [
+          { "name": "Activa 6G", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "Shine", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "SP 125", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Unicorn", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Hornet 2.0", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "CB350", "category": "Cruiser", "fuelTypes": ["Petrol"] },
+          { "name": "Dio", "category": "Scooter", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "TVS",
+        "models": [
+          { "name": "Jupiter", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "Apache RTR 160", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Apache RTR 200", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Raider 125", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Ntorq 125", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "iQube", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "Bharat AC-001" },
+          { "name": "iQube ST", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "Bharat AC-001" }
+        ]
+      },
+      {
+        "name": "Bajaj",
+        "models": [
+          { "name": "Pulsar 150", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Pulsar NS200", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Pulsar RS200", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Dominar 400", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Platina", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "CT 125X", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Chetak", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "Bharat AC-001" }
+        ]
+      },
+      {
+        "name": "Royal Enfield",
+        "models": [
+          { "name": "Classic 350", "category": "Cruiser", "fuelTypes": ["Petrol"] },
+          { "name": "Meteor 350", "category": "Cruiser", "fuelTypes": ["Petrol"] },
+          { "name": "Hunter 350", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Bullet 350", "category": "Cruiser", "fuelTypes": ["Petrol"] },
+          { "name": "Himalayan", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Continental GT 650", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Interceptor 650", "category": "Cruiser", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Yamaha",
+        "models": [
+          { "name": "FZ-S V3", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "MT-15 V2", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "R15 V4", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Fascino 125", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "Ray ZR 125", "category": "Scooter", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Suzuki",
+        "models": [
+          { "name": "Access 125", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "Burgman Street", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "Gixxer 250", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "V-Strom SX", "category": "Motorcycle", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "KTM",
+        "models": [
+          { "name": "Duke 200", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Duke 390", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "RC 200", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Adventure 390", "category": "Motorcycle", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Ather",
+        "models": [
+          { "name": "450X", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "450S", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Rizta", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Ola Electric",
+        "models": [
+          { "name": "S1 Pro", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "S1 X", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "S1 Air", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Revolt",
+        "models": [
+          { "name": "RV400", "category": "Motorcycle", "fuelTypes": ["Electric"], "defaultConnector": "Bharat DC-001" },
+          { "name": "RV1", "category": "Motorcycle", "fuelTypes": ["Electric"], "defaultConnector": "Bharat DC-001" }
+        ]
+      },
+      {
+        "name": "Ampere",
+        "models": [
+          { "name": "Nexus", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "Bharat AC-001" },
+          { "name": "Primus", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "Bharat AC-001" }
+        ]
+      },
+      {
+        "name": "Okinawa",
+        "models": [
+          { "name": "Praise Pro", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "Bharat AC-001" },
+          { "name": "Okhi-90", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "Bharat AC-001" }
+        ]
+      },
+      {
+        "name": "Simple Energy",
+        "models": [
+          { "name": "One", "category": "Scooter", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Jawa",
+        "models": [
+          { "name": "Jawa 42", "category": "Cruiser", "fuelTypes": ["Petrol"] },
+          { "name": "Perak", "category": "Cruiser", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Kawasaki",
+        "models": [
+          { "name": "Ninja 300", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Z650", "category": "Sports Bike", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Harley-Davidson",
+        "models": [
+          { "name": "X440", "category": "Cruiser", "fuelTypes": ["Petrol"] },
+          { "name": "Nightster", "category": "Cruiser", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Triumph",
+        "models": [
+          { "name": "Speed 400", "category": "Motorcycle", "fuelTypes": ["Petrol"] },
+          { "name": "Scrambler 400X", "category": "Motorcycle", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Aprilia",
+        "models": [
+          { "name": "SXR 160", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "RS 457", "category": "Sports Bike", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Vespa",
+        "models": [
+          { "name": "VXL 150", "category": "Scooter", "fuelTypes": ["Petrol"] },
+          { "name": "SXL 150", "category": "Scooter", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Ducati",
+        "models": [
+          { "name": "Panigale V2", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "Monster", "category": "Sports Bike", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "BMW Motorrad",
+        "models": [
+          { "name": "G 310 R", "category": "Sports Bike", "fuelTypes": ["Petrol"] },
+          { "name": "G 310 GS", "category": "Motorcycle", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Others",
+        "models": [
+          { "name": "Others", "category": null, "fuelTypes": ["Petrol", "Diesel", "CNG", "Electric", "Hybrid"] }
+        ]
+      }
+    ]
+  },
+  "fourWheeler": {
+    "makes": [
+      {
+        "name": "Maruti Suzuki",
+        "models": [
+          { "name": "Alto K10", "category": "Hatchback", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Swift", "category": "Hatchback", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Baleno", "category": "Hatchback", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Dzire", "category": "Sedan", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Ciaz", "category": "Sedan", "fuelTypes": ["Petrol"] },
+          { "name": "Brezza", "category": "SUV", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Grand Vitara", "category": "SUV", "fuelTypes": ["Petrol", "Hybrid"] },
+          { "name": "Fronx", "category": "SUV", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Invicto", "category": "MUV/MPV", "fuelTypes": ["Petrol", "Hybrid"] },
+          { "name": "Ertiga", "category": "MUV/MPV", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "XL6", "category": "MUV/MPV", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Jimny", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Wagon R", "category": "Hatchback", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Celerio", "category": "Hatchback", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Eeco", "category": "Van", "fuelTypes": ["Petrol", "CNG"] }
+        ]
+      },
+      {
+        "name": "Hyundai",
+        "models": [
+          { "name": "i20", "category": "Hatchback", "fuelTypes": ["Petrol"] },
+          { "name": "Grand i10 Nios", "category": "Hatchback", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Aura", "category": "Sedan", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Verna", "category": "Sedan", "fuelTypes": ["Petrol"] },
+          { "name": "Venue", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Creta", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Tucson", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Alcazar", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Kona Electric", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Ioniq 5", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Tata",
+        "models": [
+          { "name": "Punch", "category": "SUV", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Nexon", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Harrier", "category": "SUV", "fuelTypes": ["Diesel"] },
+          { "name": "Safari", "category": "SUV", "fuelTypes": ["Diesel"] },
+          { "name": "Altroz", "category": "Hatchback", "fuelTypes": ["Petrol", "Diesel", "CNG"] },
+          { "name": "Tiago", "category": "Hatchback", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Tigor", "category": "Sedan", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Curvv", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Nexon EV", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Punch EV", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Tiago EV", "category": "Hatchback", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Tigor EV", "category": "Sedan", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Curvv EV", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Mahindra",
+        "models": [
+          { "name": "Thar", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Scorpio N", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "XUV700", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "XUV300", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Bolero", "category": "SUV", "fuelTypes": ["Diesel"] },
+          { "name": "Marazzo", "category": "MUV/MPV", "fuelTypes": ["Diesel"] },
+          { "name": "XUV400", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "BE 6", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "XEV 9e", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Kia",
+        "models": [
+          { "name": "Seltos", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Sonet", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Carens", "category": "MUV/MPV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "EV6", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "EV9", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Toyota",
+        "models": [
+          { "name": "Fortuner", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Innova Crysta", "category": "MUV/MPV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Innova Hycross", "category": "MUV/MPV", "fuelTypes": ["Petrol", "Hybrid"] },
+          { "name": "Glanza", "category": "Hatchback", "fuelTypes": ["Petrol", "CNG"] },
+          { "name": "Urban Cruiser Hyryder", "category": "SUV", "fuelTypes": ["Petrol", "Hybrid"] },
+          { "name": "Camry", "category": "Sedan", "fuelTypes": ["Hybrid"] }
+        ]
+      },
+      {
+        "name": "Honda",
+        "models": [
+          { "name": "City", "category": "Sedan", "fuelTypes": ["Petrol"] },
+          { "name": "City Hybrid", "category": "Sedan", "fuelTypes": ["Hybrid"] },
+          { "name": "Amaze", "category": "Sedan", "fuelTypes": ["Petrol"] },
+          { "name": "Elevate", "category": "SUV", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "MG",
+        "models": [
+          { "name": "Hector", "category": "SUV", "fuelTypes": ["Petrol", "Diesel", "Hybrid"] },
+          { "name": "Astor", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Gloster", "category": "SUV", "fuelTypes": ["Diesel"] },
+          { "name": "ZS EV", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Comet EV", "category": "Hatchback", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Windsor EV", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Skoda",
+        "models": [
+          { "name": "Slavia", "category": "Sedan", "fuelTypes": ["Petrol"] },
+          { "name": "Kushaq", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Kodiaq", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Superb", "category": "Sedan", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Volkswagen",
+        "models": [
+          { "name": "Virtus", "category": "Sedan", "fuelTypes": ["Petrol"] },
+          { "name": "Taigun", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Tiguan", "category": "SUV", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Renault",
+        "models": [
+          { "name": "Kwid", "category": "Hatchback", "fuelTypes": ["Petrol"] },
+          { "name": "Kiger", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Triber", "category": "MUV/MPV", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Nissan",
+        "models": [
+          { "name": "Magnite", "category": "SUV", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Jeep",
+        "models": [
+          { "name": "Compass", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Meridian", "category": "SUV", "fuelTypes": ["Diesel"] },
+          { "name": "Wrangler", "category": "SUV", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Citroen",
+        "models": [
+          { "name": "C3", "category": "Hatchback", "fuelTypes": ["Petrol"] },
+          { "name": "C3 Aircross", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "eC3", "category": "Hatchback", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "BYD",
+        "models": [
+          { "name": "Atto 3", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "Seal", "category": "Sedan", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "eMAX 7", "category": "MUV/MPV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Mercedes-Benz",
+        "models": [
+          { "name": "C-Class", "category": "Sedan", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "E-Class", "category": "Sedan", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "GLC", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "GLE", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "EQA", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "EQB", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "EQS", "category": "Sedan", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "BMW",
+        "models": [
+          { "name": "3 Series", "category": "Sedan", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "5 Series", "category": "Sedan", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "X1", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "X3", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "X5", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "iX1", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "i4", "category": "Sedan", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "i7", "category": "Sedan", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "iX", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Audi",
+        "models": [
+          { "name": "A4", "category": "Sedan", "fuelTypes": ["Petrol"] },
+          { "name": "A6", "category": "Sedan", "fuelTypes": ["Petrol"] },
+          { "name": "Q3", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Q5", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Q7", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "e-tron Q8", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "e-tron GT", "category": "Sedan", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Volvo",
+        "models": [
+          { "name": "XC40", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "XC60", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "XC90", "category": "SUV", "fuelTypes": ["Petrol", "Diesel", "Hybrid"] },
+          { "name": "S90", "category": "Sedan", "fuelTypes": ["Petrol", "Hybrid"] },
+          { "name": "XC40 Recharge", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" },
+          { "name": "C40 Recharge", "category": "SUV", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Porsche",
+        "models": [
+          { "name": "Cayenne", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Macan", "category": "SUV", "fuelTypes": ["Petrol"] },
+          { "name": "Taycan", "category": "Sedan", "fuelTypes": ["Electric"], "defaultConnector": "CCS2" }
+        ]
+      },
+      {
+        "name": "Jaguar",
+        "models": [
+          { "name": "F-Pace", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] }
+        ]
+      },
+      {
+        "name": "Land Rover",
+        "models": [
+          { "name": "Defender", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Range Rover Evoque", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] },
+          { "name": "Range Rover Sport", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] }
+        ]
+      },
+      {
+        "name": "Mini",
+        "models": [
+          { "name": "Cooper", "category": "Hatchback", "fuelTypes": ["Petrol"] },
+          { "name": "Countryman", "category": "SUV", "fuelTypes": ["Petrol"] }
+        ]
+      },
+      {
+        "name": "Ford",
+        "models": [
+          { "name": "Endeavour", "category": "SUV", "fuelTypes": ["Diesel"] },
+          { "name": "EcoSport", "category": "SUV", "fuelTypes": ["Petrol", "Diesel"] }
+        ]
+      },
+      {
+        "name": "Others",
+        "models": [
+          { "name": "Others", "category": null, "fuelTypes": ["Petrol", "Diesel", "CNG", "Electric", "Hybrid"] }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+version: "3.9"
+
+# ─── Smart Parking System — Routing Stack ─────────────────────────────────────
+#
+# Starts two routing services:
+#   1. OSRM (osrm-backend with MLD profile)  → http://localhost:5001
+#   2. GraphHopper                           → http://localhost:8989
+#
+# Before running docker compose up, download and pre-process the OSM extract.
+# See ROUTING_SETUP.md for step-by-step instructions.
+#
+# Configuration:
+#   Set REGION in your shell before running (default: india-latest)
+#   export REGION=india-latest
+#   docker compose -f docker-compose.routing.yml up
+#
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+  # ─── OSRM ──────────────────────────────────────────────────────────────────
+  osrm:
+    image: ghcr.io/project-osrm/osrm-backend:v5.27.1
+    container_name: smart_parking_osrm
+    restart: unless-stopped
+    ports:
+      - "5001:5000"
+    volumes:
+      - ./osrm-data:/data
+    # The processed .osrm files must already exist in ./osrm-data/
+    # (see ROUTING_SETUP.md — run osrm-extract / partition / customize first)
+    command: >
+      osrm-routed
+        --algorithm mld
+        --max-table-size 1000
+        --max-matching-size 1000
+        /data/${OSRM_REGION:-india-latest}.osrm
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:5000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # ─── GraphHopper ───────────────────────────────────────────────────────────
+  graphhopper:
+    image: israelhikingmap/graphhopper:latest
+    container_name: smart_parking_graphhopper
+    restart: unless-stopped
+    ports:
+      - "8989:8989"
+    volumes:
+      - ./graphhopper-data:/data
+    environment:
+      # Path inside the container to the OSM PBF file (mounted via volume)
+      - JAVA_OPTS=-Xmx2g -Xms512m
+    # GraphHopper will auto-import the PBF and cache the graph in /data
+    command: >
+      server
+        /data/${GH_REGION:-india-latest}.osm.pbf
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8989/health"]
+      interval: 60s
+      timeout: 15s
+      retries: 5
+      start_period: 120s   # GH takes time to import on first run
+
+volumes:
+  osrm_data:
+  graphhopper_data:
